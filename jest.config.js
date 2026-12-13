@@ -79,7 +79,7 @@ module.exports = {
         'ts',
         'tsx'
         //   "node"
-    ]
+    ],
 
     // A map from regular expressions to module names that allow to stub out resources with a single module
     // moduleNameMapper: {},
@@ -134,7 +134,7 @@ module.exports = {
     // snapshotSerializers: [],
 
     // The test environment that will be used for testing
-    // testEnvironment: "jest-environment-jsdom",
+    testEnvironment: 'jsdom'
 
     // Options that will be passed to the testEnvironment
     // testEnvironmentOptions: {},

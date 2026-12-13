@@ -8,7 +8,7 @@
         "predeploy": "npm run build",
         "deploy": "gh-pages -d dist",
         "build": "webpack --config webpack.prod.js",
-        "dev": "webpack-dev-server -w --config webpack.dev.js",
+        "dev": "webpack serve --config webpack.dev.js",
         "test": "jest",
         "host": "http-server ./dist -c-1 -o"
     },
@@ -16,28 +16,32 @@
     "author": "Naïm Baki",
     "license": "MIT",
     "devDependencies": {
-        "@types/jest": "^24.0.23",
-        "@typescript-eslint/eslint-plugin": "^3.9.1",
-        "@typescript-eslint/parser": "^3.9.1",
-        "clean-webpack-plugin": "^3.0.0",
-        "css-loader": "^3.2.0",
-        "file-loader": "^6.0.0",
-        "gh-pages": "^3.1.0",
-        "html-webpack-plugin": "^4.3.0",
-        "http-server": "^0.12.3",
-        "jest": "^26.4.0",
-        "sass": "^1.23.7",
-        "sass-loader": "^8.0.0",
-        "style-loader": "^1.0.0",
-        "ts-jest": "^26.2.0",
-        "ts-loader": "^6.2.1",
-        "typescript": "^3.9.7",
-        "webpack": "^4.44.1",
-        "webpack-cli": "^3.3.10",
-        "webpack-dev-server": "^3.11.0",
-        "webpack-merge": "^5.1.1"
+        "@types/jest": "30.0.0",
+        "@typescript-eslint/eslint-plugin": "8.75.0",
+        "@typescript-eslint/parser": "8.75.0",
+        "css-loader": "7.1.5",
+        "gh-pages": "6.3.0",
+        "html-webpack-plugin": "5.6.8",
+        "http-server": "14.1.1",
+        "jest": "30.5.2",
+        "jest-environment-jsdom": "30.5.2",
+        "sass": "1.109.0",
+        "sass-loader": "17.1.1",
+        "style-loader": "4.0.0",
+        "ts-jest": "29.4.15",
+        "ts-loader": "9.6.2",
+        "typescript": "5.9.3",
+        "webpack": "5.113.0",
+        "webpack-cli": "7.3.3",
+        "webpack-dev-server": "6.2.1",
+        "webpack-merge": "6.0.1"
     },
     "dependencies": {
         "aurumjs": "0.5.21"
+    },
+    "overrides": {
+        "css-what": "8.1.0",
+        "glob": "15.0.3",
+        "minimatch": "11.0.13"
     }
 }

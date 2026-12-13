@@ -1,5 +1,4 @@
 const path = require('path');
-const { CleanWebpackPlugin } = require('clean-webpack-plugin');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
 
 module.exports = {
@@ -7,7 +6,6 @@ module.exports = {
         app: './src/main.tsx'
     },
     plugins: [
-        new CleanWebpackPlugin(),
         new HtmlWebpackPlugin({
             template: 'index.html',
             favicon: 'favicon.ico',
@@ -39,11 +37,9 @@ module.exports = {
             },
             {
                 test: /\.(png|jpe?g|gif)$/i,
-                loader: 'file-loader',
-                options: {
-                    name: '[name].[ext]',
-                    outputPath: 'static/images',
-                    publicPath: './static/images'
+                type: 'asset/resource',
+                generator: {
+                    filename: 'static/images/[name][ext]'
                 }
             }
         ]
@@ -52,6 +48,7 @@ module.exports = {
         extensions: ['.tsx', '.ts', '.js']
     },
     output: {
+        clean: true,
         publicPath: './',
         globalObject: 'self',
         filename: 'static/js/[name].bundle.js',
