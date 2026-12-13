@@ -5,8 +5,9 @@
         "module": "esnext",
         "target": "es2017",
         "esModuleInterop": true,
-        "jsxFactory": "Aurum.factory",
         "jsx": "react",
+        "jsxFactory": "Aurum.factory",
+        "jsxFragmentFactory": "Aurum.fragment",
         "moduleResolution": "node"
     },
     "include": ["src/**/*.ts", "src/**/*.tsx"]
