@@ -4,12 +4,14 @@
         "sourceMap": true,
         "module": "esnext",
         "target": "es2017",
+        "lib": ["es2020", "dom"],
         "esModuleInterop": true,
         "strict": true,
         "jsx": "react",
         "jsxFactory": "Aurum.factory",
         "jsxFragmentFactory": "Aurum.fragment",
-        "moduleResolution": "node"
+        "moduleResolution": "bundler",
+        "skipLibCheck": true
     },
-    "include": ["src/**/*.ts", "src/**/*.tsx"]
+    "include": ["src/**/*.ts", "src/**/*.tsx", "test/**/*.ts"]
 }
