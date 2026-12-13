@@ -1,4 +1,4 @@
-import { Aurum, DataSource } from 'aurumjs';
+import { Aurum, DataSource } from '@aurumjs/html';
 import '../scss/main.scss';
 import { findAbjadForChar } from './numeral_mapping';
 
