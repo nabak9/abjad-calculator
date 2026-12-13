@@ -1,4 +1,4 @@
-export function findAbjadForChar(char: string): number {
+export function findAbjadForChar(char: string): number | undefined {
     return numeralMapping.find((tuple) => tuple[0].includes(char))?.[1];
 }
 
